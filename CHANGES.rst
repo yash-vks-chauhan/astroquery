@@ -15,7 +15,7 @@ Service fixes and enhancements
 eso
 ^^^
 
-- Preserve slashes and decode doubled quotes in FITS strings returned by ``Eso.get_headers``. [#XXXX]
+- Preserve slashes and decode doubled quotes in FITS strings returned by ``Eso.get_headers``. [#3732]
 
 mast
 ^^^^
